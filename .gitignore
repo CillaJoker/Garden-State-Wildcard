@@ -2,11 +2,8 @@ node_modules
 dist
 .DS_Store
 
-# gsw-bot secrets
-gsw-bot/node_modules/
-gsw-bot/secrets/
-
-# whatNotBot browser session + run state
-whatNotBot/node_modules/
-whatNotBot/profile/
-whatNotBot/state/
+# These tools live in a separate private repo. Never commit them here.
+gsw-bot/
+CompFinder/
+whatNotBot/
+.claude/
